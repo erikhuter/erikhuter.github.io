@@ -142,18 +142,21 @@ cv:
 
     Advanced Coursework:
       - bullet: "**MATH 512**: Introduction to Modern Algebra, Grade: A"
-      - bullet: "**STAT 610/611**: Mathematical Statistics I & II, Grade: A"
+      - bullet: "**STAT 610**: Mathematical Statistics I, Grade: A"
+      - bullet: "**STAT 611**: Mathematical Statistics II, Grade: A"
       - bullet: "**MATH 500**: Mathematical Theory of Interest, Grade: A"
       - bullet: "**MATH 560**: Introduction to Topology, Grade: A"
       - bullet: "**MATH 510**: Discrete Mathematics, Grade: A"
       - bullet: "**MATH 721**: Introduction to Real Analysis, Grade: A"
       - bullet: "**MATH 723**: Complex Functions, Grade: A"
       - bullet: "**MATH 882**: Differential Geometry, Grade: A"
-      - bullet: "**STAT 770**: Theory of Statistics, Grade: tbd"
-      - bullet: "**MATH 821**: Real Analysis, Grade: tbd"
-      - bullet: "**MATH 825**: Complex Analysis, Grade: tbd"
-      - bullet: "**MATH 770/771**: Introduction to Topology/Geometry I & II, Grade: tbd"
-      - bullet: "**MATH 731**: Abstract Algebra II, Grade: tbd"
+      - bullet: "**STAT 770**: Theory of Statistics, Grade: A"
+      - bullet: "**MATH 821**: Real Analysis, Grade: A"
+      - bullet: "**MATH 825**: Complex Analysis, Grade: A"
+      - bullet: "**MATH 770**: Introduction to Topology/Geometry I, Grade: A"
+      - bullet: "**MATH 771**: Introduction to Topology/Geometry II, Grade: tbd"
+      - bullet: "**MATH 799**: Introduction to Functional Analysis, Grade: tbd"
+      - bullet: "**MATH 831**: Analytic Number Theory, Grade: tbd"
 
     Technical Skills:
       - label: "Languages"
